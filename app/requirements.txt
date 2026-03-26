@@ -1,0 +1,6 @@
+# Instala las librerias o herramientas lsiatadas en este archivo
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+prometheus-client
